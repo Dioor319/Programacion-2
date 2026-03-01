@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled3.dir\\main.cpp.obj -c C:\\Users\\dpaes\\CLionProjects\\untitled3\\main.cpp",
+  "file": "C:/Users/dpaes/CLionProjects/untitled3/main.cpp",
+  "output": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug/CMakeFiles/untitled3.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled3.dir\\animal.cpp.obj -c C:\\Users\\dpaes\\CLionProjects\\untitled3\\animal.cpp",
+  "file": "C:/Users/dpaes/CLionProjects/untitled3/animal.cpp",
+  "output": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug/CMakeFiles/untitled3.dir/animal.cpp.obj"
+},
+{
+  "directory": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled3.dir\\maifero.cpp.obj -c C:\\Users\\dpaes\\CLionProjects\\untitled3\\maifero.cpp",
+  "file": "C:/Users/dpaes/CLionProjects/untitled3/maifero.cpp",
+  "output": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug/CMakeFiles/untitled3.dir/maifero.cpp.obj"
+},
+{
+  "directory": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled3.dir\\perro.cpp.obj -c C:\\Users\\dpaes\\CLionProjects\\untitled3\\perro.cpp",
+  "file": "C:/Users/dpaes/CLionProjects/untitled3/perro.cpp",
+  "output": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug/CMakeFiles/untitled3.dir/perro.cpp.obj"
+},
+{
+  "directory": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled3.dir\\Vehiculo.cpp.obj -c C:\\Users\\dpaes\\CLionProjects\\untitled3\\Vehiculo.cpp",
+  "file": "C:/Users/dpaes/CLionProjects/untitled3/Vehiculo.cpp",
+  "output": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug/CMakeFiles/untitled3.dir/Vehiculo.cpp.obj"
+},
+{
+  "directory": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled3.dir\\Automovil.cpp.obj -c C:\\Users\\dpaes\\CLionProjects\\untitled3\\Automovil.cpp",
+  "file": "C:/Users/dpaes/CLionProjects/untitled3/Automovil.cpp",
+  "output": "C:/Users/dpaes/CLionProjects/untitled3/cmake-build-debug/CMakeFiles/untitled3.dir/Automovil.cpp.obj"
+}
+]
